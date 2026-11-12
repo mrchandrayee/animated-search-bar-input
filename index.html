@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17181c">
+  <title>Animated Search Bar Input</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <form class="search-form" id="searchForm" role="search">
+      <button class="search-toggle" id="searchToggle" type="button" aria-label="Open search" aria-expanded="false">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.8" cy="10.8" r="6.8"></circle>
+          <path d="m16 16 5 5"></path>
+        </svg>
+      </button>
+      <input id="searchInput" class="search-input" type="search" placeholder="Search..." autocomplete="off" aria-label="Search">
+      <button class="clear-button" id="clearButton" type="button" aria-label="Clear search" tabindex="-1">×</button>
+    </form>
+    <p class="search-feedback" id="searchFeedback" aria-live="polite"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
